@@ -1,0 +1,1 @@
+Tripzo will be linked to Steem Blockchain.
